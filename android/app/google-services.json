@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637580168476",
+    "project_id": "aman-35661",
+    "storage_bucket": "aman-35661.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637580168476:android:4151a1e588d3bbc777bed9",
+        "android_client_info": {
+          "package_name": "com.aman.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIJze6qtBYj4j_kA8iZs_uUuREkPm5lig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
